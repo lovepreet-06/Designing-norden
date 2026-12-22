@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NORDEN — Carry More. In Style.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Section 1: Top Bar + Hero -->
+  <div class="top-bar">
+    <div class="container top-bar__inner">
+      <p class="top-bar__text">
+        Free Shipping on Orders Over $100
+        <span class="top-bar__divider" aria-hidden="true">|</span>
+        30-Day Easy Returns
+      </p>
+    </div>
+  </div>
+
+  <section class="hero" id="home" aria-label="Featured leather backpacks">
+    <div class="hero__media">
+      <img
+        src="images/home.jpeg"
+        alt="Man wearing a dark coat and carrying a cognac leather backpack"
+        class="hero__img"
+      />
+      <div class="hero__scrim" aria-hidden="true"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a href="index.html" class="brand-logo" aria-label="NORDEN Home">
+          <svg class="brand-logo__mark" width="44" height="18" viewBox="0 0 44 18" fill="none" aria-hidden="true">
+            <path d="M2 16L14 3L26 16" stroke="currentColor" stroke-width="1.3" />
+            <path d="M19 16L30 5L42 16" stroke="currentColor" stroke-width="1.3" />
+          </svg>
+          <span class="brand-logo__wordmark">NORDEN</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary Navigation">
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link nav__link--active">Home</a></li>
+            <li><a href="#collection" class="nav__link">Shop</a></li>
+            <li><a href="about.html" class="nav__link">About</a></li>
+            <li><a href="contact.html#faq-section" class="nav__link">FAQ</a></li>
+            <li><a href="contact.html" class="nav__link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="icon-btn" aria-label="Search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="11" cy="11" r="7" />
+              <line x1="16.5" y1="16.5" x2="21" y2="21" />
+            </svg>
+          </button>
+
+          <button type="button" class="icon-btn" aria-label="Account">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4.5 20C4.5 16.4 7.8 14 12 14C16.2 14 19.5 16.4 19.5 20" />
+            </svg>
+          </button>
+
+          <button type="button" class="icon-btn cart-btn" aria-label="Cart with 1 item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M6 7H18L19 20H5L6 7Z" />
+              <path d="M9 7V6C9 4.3 10.3 3 12 3C13.7 3 15 4.3 15 6V7" />
+            </svg>
+            <span class="cart-btn__badge">1</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="container hero__content">
+      <div class="eyebrow-row eyebrow-row--light">
+        <span class="eyebrow-text">PREMIUM LEATHER BACKPACKS</span>
+        <span class="eyebrow-line" aria-hidden="true"></span>
+      </div>
+
+      <h1 class="hero__title">Carry More.<br />In Style.</h1>
+
+      <p class="hero__subtitle">
+        Timeless design. Unmatched quality. Built for your journey.
+      </p>
+
+      <a href="#collection" class="btn btn--tan">
+        <span>Shop the Collection</span>
+        <span class="btn__arrow" aria-hidden="true">&rarr;</span>
+      </a>
+    </div>
+
+    <div class="container hero__footer">
+      <div class="hero-counter">
+        <span class="hero-counter__current">01</span>
+        <span class="hero-counter__total">/ 03</span>
+        <div class="hero-counter__arrows">
+          <button type="button" class="hero-arrow" aria-label="Previous slide">&larr;</button>
+          <button type="button" class="hero-arrow" aria-label="Next slide">&rarr;</button>
+        </div>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span class="hero-scroll__label">Scroll</span>
+        <span class="hero-scroll__line"></span>
+        <span class="hero-scroll__pill"></span>
+      </div>
+    </div>
+  </section>
+
+<!-- Section 2: Features Bar -->
+  <section class="features-bar" aria-label="Store highlights">
+    <div class="container features-bar__grid">
+      <div class="feature-item">
+        <svg class="feature-item__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <rect x="1.5" y="6" width="13" height="10" rx="1" />
+          <path d="M14.5 9.5H19L22.5 13V16H14.5V9.5Z" />
+          <circle cx="6.5" cy="17.5" r="2" />
+          <circle cx="18.5" cy="17.5" r="2" />
+        </svg>
+        <div class="feature-item__copy">
+          <h2 class="feature-item__title">Free Shipping</h2>
+          <p class="feature-item__desc">On Orders Over $100</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <svg class="feature-item__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <path d="M12 3L4 6.5V12.5C4 17.3 7.4 21.5 12 22.5C16.6 21.5 20 17.3 20 12.5V6.5L12 3Z" />
+          <path d="M9 12.2L11.2 14.4L15.3 10.2" />
+        </svg>
+        <div class="feature-item__copy">
+          <h2 class="feature-item__title">30-Day Returns</h2>
+          <p class="feature-item__desc">Hassle-Free</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <svg class="feature-item__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <polygon points="6.5 4.5 17.5 4.5 21.5 9.5 12 20.5 2.5 9.5 6.5 4.5" />
+          <polyline points="2.5 9.5 21.5 9.5" />
+          <polyline points="8.5 4.5 6.5 9.5 12 20.5 17.5 9.5 15.5 4.5" />
+        </svg>
+        <div class="feature-item__copy">
+          <h2 class="feature-item__title">Premium Quality</h2>
+          <p class="feature-item__desc">Genuine Leather</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <svg class="feature-item__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <path d="M4 13V11C4 6.6 7.6 3 12 3C16.4 3 20 6.6 20 11V13" />
+          <rect x="2.5" y="12" width="3.5" height="6.5" rx="1.5" />
+          <rect x="18" y="12" width="3.5" height="6.5" rx="1.5" />
+          <path d="M18 18.5C18 20.2 16.4 21.5 14.5 21.5H12.5" />
+        </svg>
+        <div class="feature-item__copy">
+          <h2 class="feature-item__title">24/7 Support</h2>
+          <p class="feature-item__desc">Always Here</p>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- Section 3: Our Collection -->
+  <section class="collection" id="collection" aria-labelledby="collection-heading">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <div class="eyebrow-row eyebrow-row--dark eyebrow-row--center">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span class="eyebrow-text">OUR COLLECTION</span>
+          <span class="eyebrow-line" aria-hidden="true"></span>
+        </div>
+        <h2 id="collection-heading" class="section-heading">Explore Our Premium Backpacks</h2>
+        <p class="section-subcopy">Crafted for work, travel and everyday adventures.</p>
+      </div>
+
+      <div class="products-grid">
+        <article class="product-card">
+          <a href="#collection" class="product-card__media">
+            <img
+              src="images/bag1.jpeg"
+              alt="Classic Leather Backpack"
+              class="product-card__img"
+            />
+          </a>
+          <div class="product-card__body">
+            <div class="product-card__info">
+              <h3 class="product-card__title">Classic Leather Backpack</h3>
+              <p class="product-card__price">$249.00</p>
+            </div>
+            <a href="#collection" class="product-card__arrow" aria-label="View Classic Leather Backpack">
+              &rarr;
+            </a>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <a href="#collection" class="product-card__media">
+            <img
+              src="images/bag2.jpeg"
+              alt="Urban Explorer Backpack"
+              class="product-card__img"
+            />
+          </a>
+          <div class="product-card__body">
+            <div class="product-card__info">
+              <h3 class="product-card__title">Urban Explorer Backpack</h3>
+              <p class="product-card__price">$279.00</p>
+            </div>
+            <a href="#collection" class="product-card__arrow" aria-label="View Urban Explorer Backpack">
+              &rarr;
+            </a>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <a href="#collection" class="product-card__media">
+            <img
+              src="images/bag3.jpeg"
+              alt="Vintage Rolltop Backpack"
+              class="product-card__img"
+            />
+          </a>
+          <div class="product-card__body">
+            <div class="product-card__info">
+              <h3 class="product-card__title">Vintage Rolltop Backpack</h3>
+              <p class="product-card__price">$269.00</p>
+            </div>
+            <a href="#collection" class="product-card__arrow" aria-label="View Vintage Rolltop Backpack">
+              &rarr;
+            </a>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <a href="#collection" class="product-card__media">
+            <img
+              src="images/bag4.jpeg"
+              alt="Minimalist Backpack"
+              class="product-card__img"
+            />
+          </a>
+          <div class="product-card__body">
+            <div class="product-card__info">
+              <h3 class="product-card__title">Minimalist Backpack</h3>
+              <p class="product-card__price">$229.00</p>
+            </div>
+            <a href="#collection" class="product-card__arrow" aria-label="View Minimalist Backpack">
+              &rarr;
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+<!-- Section 4: Promo Banner & Craftsmanship -->
+  <section class="promo-banner" aria-labelledby="promo-banner-heading">
+    <div class="promo-banner__media">
+      <img
+        src="images/about.jpeg"
+        alt="Person walking along a colonnade wearing a black leather backpack"
+        class="promo-banner__img"
+      />
+      <div class="promo-banner__scrim" aria-hidden="true"></div>
+    </div>
+
+    <div class="container promo-banner__content">
+      <div class="eyebrow-row eyebrow-row--light">
+        <span class="eyebrow-text">DESIGNED FOR MODERN LIFE</span>
+        <span class="eyebrow-line" aria-hidden="true"></span>
+      </div>
+
+      <h2 id="promo-banner-heading" class="promo-banner__title">
+        Wherever You Go,<br />Go in Style
+      </h2>
+
+      <p class="promo-banner__subtitle">
+        A perfect blend of elegance, durability and functionality.
+      </p>
+
+      <a href="#collection" class="btn btn--tan">
+        <span>Shop Now</span>
+        <span class="btn__arrow" aria-hidden="true">&rarr;</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="craftsmanship" id="craftsmanship" aria-labelledby="craftsmanship-heading">
+    <div class="craftsmanship__grid">
+      <div class="craftsmanship__media">
+        <img
+          src="images/faq.jpeg"
+          alt="Artisan hand-stitching genuine brown leather"
+          class="craftsmanship__img"
+        />
+      </div>
+
+      <div class="craftsmanship__content">
+        <div class="eyebrow-row eyebrow-row--dark">
+          <span class="eyebrow-text">OUR CRAFTSMANSHIP</span>
+          <span class="eyebrow-line" aria-hidden="true"></span>
+        </div>
+
+        <h2 id="craftsmanship-heading" class="craftsmanship__title">Built to Last</h2>
+
+        <p class="craftsmanship__text">
+          Made from the finest genuine leather, our backpacks are designed for durability,
+          with attention to every detail.
+        </p>
+
+        <a href="about.html" class="btn btn--charcoal">
+          <span>Learn More</span>
+          <span class="btn__arrow" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+<!-- Section 5: Testimonials, Newsletter & Footer -->
+  <section class="testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <div class="eyebrow-row eyebrow-row--dark eyebrow-row--center">
+          <span class="eyebrow-line" aria-hidden="true"></span>
+          <span class="eyebrow-text">WHAT OUR CUSTOMERS SAY</span>
+          <span class="eyebrow-line" aria-hidden="true"></span>
+        </div>
+        <h2 id="testimonials-heading" class="section-heading">Trusted by Thousands</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <article class="testimonial-card">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="testimonial-card__quote">
+            “Absolutely love the quality and design. Perfect for work and travel!”
+          </blockquote>
+          <footer class="testimonial-card__author">
+            <img
+              src="images/b1.jpeg"
+              alt="Daniel Kim"
+              class="testimonial-card__avatar"
+            />
+            <div>
+              <cite class="testimonial-card__name">Daniel Kim</cite>
+              <span class="testimonial-card__role">Verified Buyer</span>
+            </div>
+          </footer>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="testimonial-card__quote">
+            “Stylish, spacious and super premium. Worth every penny.”
+          </blockquote>
+          <footer class="testimonial-card__author">
+            <img
+              src="images/girl.jpeg"
+              alt="Sarah Johnson"
+              class="testimonial-card__avatar"
+            />
+            <div>
+              <cite class="testimonial-card__name">Sarah Johnson</cite>
+              <span class="testimonial-card__role">Verified Buyer</span>
+            </div>
+          </footer>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="testimonial-card__quote">
+            “Best backpack I've ever owned. Highly recommended!”
+          </blockquote>
+          <footer class="testimonial-card__author">
+            <img
+              src="images/b2.jpeg"
+              alt="Michael Brown"
+              class="testimonial-card__avatar"
+            />
+            <div>
+              <cite class="testimonial-card__name">Michael Brown</cite>
+              <span class="testimonial-card__role">Verified Buyer</span>
+            </div>
+          </footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter" id="newsletter" aria-labelledby="newsletter-heading">
+    <div class="newsletter__media">
+      <img
+        src="images/mtn.jpeg"
+        alt="Dark misty mountain ridges"
+        class="newsletter__img"
+      />
+      <div class="newsletter__scrim" aria-hidden="true"></div>
+    </div>
+
+    <div class="container newsletter__inner">
+      <div class="newsletter__copy">
+        <h2 id="newsletter-heading" class="newsletter__title">Stay in the Loop</h2>
+        <p class="newsletter__subtitle">Get exclusive offers, new arrivals and more.</p>
+      </div>
+
+      <form class="newsletter__form" action="#" method="post">
+        <label for="newsletter-email" class="visually-hidden">Email address</label>
+        <input
+          id="newsletter-email"
+          type="email"
+          class="newsletter__input"
+          placeholder="Enter your email address"
+          required
+        />
+        <button type="submit" class="btn btn--tan newsletter__submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo brand-logo--stacked" aria-label="NORDEN">
+            <svg
+              class="brand-logo__mark"
+              width="48"
+              height="18"
+              viewBox="0 0 48 18"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path d="M2 16L15 3L28 16" stroke="currentColor" stroke-width="1.3" />
+              <path d="M20 16L32 4L46 16" stroke="currentColor" stroke-width="1.3" />
+            </svg>
+            <span class="brand-logo__wordmark">NORDEN</span>
+          </a>
+          <p class="footer-brand__tagline">Go Further.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-col__heading">Quick Links</h3>
+          <ul class="footer-col__list">
+            <li><a href="#collection">Shop</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html#faq-section">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-col__heading">Customer Care</h3>
+          <ul class="footer-col__list">
+            <li><a href="#collection">Shipping Policy</a></li>
+            <li><a href="#collection">Return Policy</a></li>
+            <li><a href="#collection">Size Guide</a></li>
+            <li><a href="#collection">Track Your Order</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-col__heading">Follow Us</h3>
+          <div class="social-links">
+            <a href="#newsletter" class="social-link" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+
+            <a href="#newsletter" class="social-link" aria-label="Facebook">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M14 9H17V5H14C11.8 5 10 6.8 10 9V11H7.5V15H10V21H14V15H16.5L17 11H14V9Z" />
+              </svg>
+            </a>
+
+            <a href="#newsletter" class="social-link" aria-label="Pinterest">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M10.5 19.5L12 13.5M12 13.5C11.4 12.8 11.2 11.7 11.6 10.6C12 9.4 13.2 8.8 14.4 9.1C15.6 9.4 16.2 10.7 15.8 12.2C15.4 13.6 14.3 14.4 13 14.2" />
+              </svg>
+            </a>
+
+            <a href="#newsletter" class="social-link" aria-label="YouTube">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="2.5" y="6" width="19" height="12" rx="4" />
+                <polygon points="10.5 9.5 15 12 10.5 14.5" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p class="site-footer__copyright">© 2026 Norden. All rights reserved.</p>
+
+        <div class="site-footer__legal">
+          <a href="contact.html">Privacy Policy</a>
+          <span>|</span>
+          <a href="contact.html">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
